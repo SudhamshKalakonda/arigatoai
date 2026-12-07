@@ -20,7 +20,7 @@ ArigatoAI is an AI assistant that:
 - Indexes all content in Pinecone vector database
 - Answers questions instantly using RAG + Groq Llama 3.3 70B
 - Updates its knowledge base every Monday automatically
-- Embeds on any website with a single line of code
+
 
 ---
 
